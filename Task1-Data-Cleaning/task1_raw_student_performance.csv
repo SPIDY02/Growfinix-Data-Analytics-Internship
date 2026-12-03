@@ -1,0 +1,35 @@
+Student_ID,Student_Name,Gender,Department,Enrollment_Date,Attendance_Pct,Math_Score,Science_Score,English_Score
+STU001,  aarav sharma,male,Computer Science,2026-01-10,92,88,84,79
+STU002,Priya Nair,F,ece,10/01/2026,86,91,89,93
+STU003,Rohan  Verma,M,Mechanical,2026-01-11,78,,74,71
+STU004,ANANYA IYER,female,Computer Science,"Jan 12, 2026",95,94,92,90
+STU004,ANANYA IYER,female,Computer Science,"Jan 12, 2026",95,94,92,90
+STU005,Karthik Menon,Male,IT,2026-01-12,81,76,80,75
+STU006,sneha patel ,Female,Comp Sci,13/01/2026,89,85,82,88
+STU007,Vikram Rao,M,Mechanical,2026-01-14,72,108,68,65
+STU008,Meera Krishnan,Female,Electronics,2026-01-14,94,90,93,91
+STU009,Arjun Das,male,Information Tech,15/01/2026,83,79,,77
+STU010,Divya Gupta,F,cs,2026-01-15,91,87,85,89
+STU011,Siddharth Joshi,Male,mech,"Jan 16, 2026",68,58,62,60
+STU011,Siddharth Joshi,Male,mech,"Jan 16, 2026",68,58,62,60
+STU012,Kavya Reddy,female,Computer Science,2026-01-17,96,95,94,92
+STU013,Nikhil Kumar,M,ECE,17/01/2026,77,72,70,68
+STU014,Pooja Singh,Female,IT,2026-01-18,,82,79,84
+STU015,RAHUL MEHTA,Male,Computer Science,2026-01-18,88,84,86,81
+STU016,Ishita Bose,F,Electronics,19/01/2026,85,74,-12,78
+STU017,Aditya Kulkarni,male,Mechanical,2026-01-19,79,69,71,67
+STU018,Neha Agarwal,Female,Comp Sci,"Jan 20, 2026",93,92,88,94
+STU019,Varun Pillai,M,Information Tech,2026-01-20,74,65,67,63
+STU019,Varun Pillai,M,Information Tech,2026-01-20,74,65,67,63
+STU020,tanvi desai,female,ECE,21/01/2026,90,86,89,85
+STU021,Manish Tiwari,Male,mech,2026-01-21,64,52,55,58
+STU022,Shruti Bansal,F,Computer Science,2026-01-22,87,81,83,
+STU023,Deepak Chawla,M,IT,"Jan 22, 2026",80,75,73,76
+STU024,Ritika Malhotra,Female,Electronics,2026-01-23,115,88,90,87
+STU025,Harsh Vardhan,male,cs,23/01/2026,84,78,81,79
+STU025,Harsh Vardhan,male,cs,23/01/2026,84,78,81,79
+STU026,Anjali Mishra,Female,Mechanical,2026-01-24,82,77,75,80
+STU027,Pranav Saxena,M,Computer Science,2026-01-24,91,89,91,86
+STU028,Swati Kapoor,female,IT,25/01/2026,86,,82,85
+STU029,Kunal Bhatia,Male,ECE,2026-01-25,71,61,59,64
+STU030,Simran Kaur,F,Computer Science,"Jan 26, 2026",95,93,95,91
