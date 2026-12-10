@@ -1,0 +1,103 @@
+============================================================================
+TASK 3: VERIFIED SQL QUERY OUTPUTS (STUDENT PERFORMANCE DATABASE)
+Growfinix 15-Day Data Analytics Internship | 2 Tables, 30 Students, 8 Queries
+============================================================================
+
+### Query 1: Top 5 Students by Average Exam Score (SELECT, ORDER BY, LIMIT)
++------------+----------------+------------------+-------------+-----------+
+| student_id | student_name   | dept_name        | total_score | avg_score |
++------------+----------------+------------------+-------------+-----------+
+| STU012     | Kavya Reddy    | Computer Science | 281         | 93.7      |
+| STU030     | Simran Kaur    | Computer Science | 279         | 93.0      |
+| STU004     | Ananya Iyer    | Computer Science | 276         | 92.0      |
+| STU008     | Meera Krishnan | Electronics      | 274         | 91.3      |
+| STU018     | Neha Agarwal   | Computer Science | 274         | 91.3      |
++------------+----------------+------------------+-------------+-----------+
+(5 rows returned)
+
+### Query 2: At-Risk Students Below 75% Attendance (WHERE, ORDER BY)
++------------+-----------------+------------------+----------------+-----------+
+| student_id | student_name    | dept_name        | attendance_pct | avg_score |
++------------+-----------------+------------------+----------------+-----------+
+| STU021     | Manish Tiwari   | Mechanical       | 64             | 55.0      |
+| STU011     | Siddharth Joshi | Mechanical       | 68             | 60.0      |
+| STU029     | Kunal Bhatia    | Electronics      | 71             | 61.3      |
+| STU007     | Vikram Rao      | Mechanical       | 72             | 77.7      |
+| STU019     | Varun Pillai    | Information Tech | 74             | 65.0      |
++------------+-----------------+------------------+----------------+-----------+
+(5 rows returned)
+
+### Query 3: Department-Wise Performance Summary (INNER JOIN, GROUP BY, Aggregates)
++------------------+---------------+----------------+----------+-------------+-------------+-------------+
+| dept_name        | student_count | avg_attendance | avg_math | avg_science | avg_english | overall_avg |
++------------------+---------------+----------------+----------+-------------+-------------+-------------+
+| Computer Science | 11            | 91.0           | 87.8     | 87.4        | 86.3        | 87.2        |
+| Electronics      | 7             | 86.1           | 80.3     | 81.7        | 80.9        | 81.0        |
+| Information Tech | 6             | 81.7           | 76.5     | 77.2        | 76.7        | 76.8        |
+| Mechanical       | 6             | 73.8           | 73.0     | 67.5        | 66.8        | 69.1        |
++------------------+---------------+----------------+----------+-------------+-------------+-------------+
+(4 rows returned)
+
+### Query 4: Pass Rate by Department Using CASE WHEN (JOIN, GROUP BY, Aggregates)
++------------------+----------------+------------+---------------+
+| dept_name        | total_students | pass_count | pass_rate_pct |
++------------------+----------------+------------+---------------+
+| Computer Science | 11             | 11         | 100.0         |
+| Electronics      | 7              | 6          | 85.7          |
+| Information Tech | 6              | 5          | 83.3          |
+| Mechanical       | 6              | 3          | 50.0          |
++------------------+----------------+------------+---------------+
+(4 rows returned)
+
+### Query 5: High-Performing Departments with Avg Score >= 80 (JOIN, GROUP BY, HAVING)
++------------------+------------------------+----------+----------+----------+
+| dept_name        | dept_head              | building | students | dept_avg |
++------------------+------------------------+----------+----------+----------+
+| Computer Science | Dr. Ramesh Krishnan    | Block A  | 11       | 87.2     |
+| Electronics      | Dr. Meenakshi Sundaram | Block B  | 7        | 81.0     |
++------------------+------------------------+----------+----------+----------+
+(2 rows returned)
+
+### Query 6: Gender-Wise Performance Comparison (GROUP BY, Aggregates)
++--------+---------------+----------------+-----------+-----------------+
+| gender | student_count | avg_attendance | avg_score | passed_students |
++--------+---------------+----------------+-----------+-----------------+
+| Female | 15            | 90.3           | 86.7      | 15              |
+| Male   | 15            | 78.8           | 73.3      | 10              |
++--------+---------------+----------------+-----------+-----------------+
+(2 rows returned)
+
+### Query 7: Grade Distribution Across All 30 Students (CASE WHEN, GROUP BY)
++-------+---------------+
+| grade | student_count |
++-------+---------------+
+| A     | 10            |
+| B     | 8             |
+| A+    | 6             |
+| F     | 5             |
+| C     | 1             |
++-------+---------------+
+(5 rows returned)
+
+### Query 8: Students Scoring Above Their Own Department Average (JOIN + Subquery)
++------------+-----------------+------------------+-------------+----------+
+| student_id | student_name    | dept_name        | student_avg | dept_avg |
++------------+-----------------+------------------+-------------+----------+
+| STU012     | Kavya Reddy     | Computer Science | 93.7        | 87.2     |
+| STU030     | Simran Kaur     | Computer Science | 93.0        | 87.2     |
+| STU004     | Ananya Iyer     | Computer Science | 92.0        | 87.2     |
+| STU018     | Neha Agarwal    | Computer Science | 91.3        | 87.2     |
+| STU027     | Pranav Saxena   | Computer Science | 88.7        | 87.2     |
+| STU008     | Meera Krishnan  | Electronics      | 91.3        | 81.0     |
+| STU002     | Priya Nair      | Electronics      | 91.0        | 81.0     |
+| STU024     | Ritika Malhotra | Electronics      | 88.3        | 81.0     |
+| STU020     | Tanvi Desai     | Electronics      | 86.7        | 81.0     |
+| STU028     | Swati Kapoor    | Information Tech | 83.0        | 76.8     |
+| STU014     | Pooja Singh     | Information Tech | 81.7        | 76.8     |
+| STU009     | Arjun Das       | Information Tech | 79.3        | 76.8     |
+| STU005     | Karthik Menon   | Information Tech | 77.0        | 76.8     |
+| STU007     | Vikram Rao      | Mechanical       | 77.7        | 69.1     |
+| STU026     | Anjali Mishra   | Mechanical       | 77.3        | 69.1     |
+| STU003     | Rohan Verma     | Mechanical       | 75.7        | 69.1     |
++------------+-----------------+------------------+-------------+----------+
+(16 rows returned)
